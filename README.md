@@ -152,6 +152,8 @@ Use the code in the first column as the folder name.
 | `kok` | Konkani : कोंकणी |
 | `mni` | Manipuri / Meiteilon : ꯃꯤꯇꯩ ꯂꯣꯟ |
 | `sat` | Santali : ᱥᱟᱱᱛᱟᱲᱤ |
+| `ja` | Japanese : 日本語 |
+| `es` | Spanish : Español |
 
 **If your language is not on this list, add it.** Make the folder with a
 sensible short code and put your file in it, exactly as in the steps above.
